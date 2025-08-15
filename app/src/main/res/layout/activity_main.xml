@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mainLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0B0E1C"
+    android:padding="20dp">
+
+
+    <TextView
+        android:id="@+id/alarmTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Alarm"
+        android:textColor="#00FFE0"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:shadowColor="#00FFE0"
+        android:shadowDx="0"
+        android:shadowDy="0"
+        android:shadowRadius="12"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="30dp"/>
+
+
+    <VideoView
+        android:id="@+id/clockVideo"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_below="@id/alarmTitle"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="10dp" />
+
+
+
+    <!-- Alarm Info Box -->
+    <LinearLayout
+        android:id="@+id/alarmCard"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:layout_below="@id/clockVideo"
+        android:layout_marginTop="30dp"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:background="@drawable/glass_bg"
+        android:elevation="8dp"
+        android:gravity="center">
+
+        <TextView
+            android:id="@+id/noAlarmsText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="No Alarms Yet"
+            android:textColor="#EEEEEE"
+            android:textSize="18sp"
+            android:textStyle="italic" />
+    </LinearLayout>
+
+    <ImageButton
+        android:id="@+id/fab"
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:src="@drawable/ic_add"
+        android:background="@drawable/rounded_fab_bg"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="90dp"
+        android:contentDescription="Add Alarm"
+        android:elevation="12dp" />
+
+    <!-- Bottom Navigation -->
+    <LinearLayout
+        android:id="@+id/bottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="75dp"
+        android:layout_alignParentBottom="true"
+        android:orientation="horizontal"
+        android:background="#121421"
+        android:weightSum="4"
+        android:gravity="center">
+
+        <!-- Alarm Tab -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <ImageView
+                android:id="@+id/icon_alarm"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:src="@drawable/alarm"
+                android:tint="#00FFE0"
+                android:contentDescription="Alarm" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Alarm"
+                android:textColor="#CCCCCC"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- World Clock Tab -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <ImageView
+                android:id="@+id/icon_world_clock"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:src="@drawable/world_clock"
+                android:tint="#8888FF"
+                android:contentDescription="World Clock" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="World Clock"
+                android:textColor="#CCCCCC"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- Stopwatch Tab -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <ImageView
+                android:id="@+id/icon_stopwatch"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:src="@drawable/stopwatch"
+                android:tint="#FF77FF"
+                android:contentDescription="Stopwatch" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Stopwatch"
+                android:textColor="#CCCCCC"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- Timer Tab -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <ImageView
+                android:id="@+id/timer"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:src="@drawable/timer"
+                android:tint="#FFA500"
+                android:contentDescription="Timer" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Timer"
+                android:textColor="#CCCCCC"
+                android:textSize="12sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+</RelativeLayout>
